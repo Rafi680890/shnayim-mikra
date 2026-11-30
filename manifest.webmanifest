@@ -4,7 +4,7 @@
   "lang": "he",
   "dir": "rtl",
   "start_url": "./index.html",
-  "scope": "./",
+  "scope": "/shnayim-mikra",
   "display": "standalone",
   "background_color": "#f4efe4",
   "theme_color": "#10294f",
